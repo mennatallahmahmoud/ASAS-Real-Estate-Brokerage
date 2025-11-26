@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ASAS - Real Estate Brokerage</title>
+        <link rel="icon" href="imgs/asas logo.svg"/>
+        <link rel="stylesheet" href="css/bootstrap.rtl.min.css">
+        <link rel="stylesheet" href="css/main.css">
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expand-lg dark-blue-bg">
+            <div class="container-fluid">
+                <div class="text-light d-flex align-items-center ms-auto">
+                    <button class="text-light">عربي</button>
+                        |
+                    <button class="text-light">EN</button>
+                </div>
+            </div>
+        </nav>
+        <nav class="navbar logo-navbar navbar-expand-lg">
+            <div class="container">
+                <a href="/" class="d-flex align-items-center justify-content-center gap-1">
+                    <img src="imgs/asas logo.svg" class="navbar-logo img-fluid" alt="Logo"/>
+                    <div class="d-flex flex-column lh-sm dark-blue-color">
+                        <span class=""> أساس للوساطة العقارية</span>
+                        <span>ASAS Real Estate Brokerage</span>
+                    </div>
+                </a>
+                <div class="d-none d-md-flex align-items-center gap-2">
+                    <a href="https://www.instagram.com" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="darkblue" class="bi bi-instagram" viewBox="0 0 16 16">
+                            <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.x.com" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="darkblue" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                            <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="darkblue" class="bi bi-facebook" viewBox="0 0 16 16">
+                            <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </nav>
+        <nav class="navbar links-navbar navbar-expand-lg dark-blue-bg">
+            <div class="container-fluid">
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="white" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav fs-6">
+                        <li class="nav-item">
+                            <a class="nav-link text-light active" aria-current="page" href="#">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">من نحن</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">الخدمات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">العقارات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">المشاريع</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">العروض الاستثمارية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">المدونة / الأخبار</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">انضم لفريقنا</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">تواصل معنا</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        
+        <section class="hero-section position-relative">
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item position-relative active">
+                        <img src="imgs/hero-section (3).webp" class="img-fluid d-block w-100" alt="Hero Section Img 1">
+                        <div class="position-absolute z-3 top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                            <h2 class="hero-captions text-light fw-bold text-center px-1">نرشدك نحو أفضل الفرص العقارية بثقة واحتراف</h2>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="imgs/hero-section (1).webp" class="img-fluid d-block w-100" alt="Hero Section Img 2">
+                        <div class="position-absolute z-3 top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                            <h2 class="hero-captions text-light fw-bold text-center px-1">نحو استثمارك العقاري الذكي، بكل ثقة</h2>
+                        </div>
+                    </div>
+                    <div class="carousel-item position-relative">
+                        <img src="imgs/hero-section (2).webp" class="img-fluid d-block w-100" alt="Hero Section Img 3">
+                        <div class="position-absolute z-3 top-0 start-0 w-100 h-100 d-flex justify-content-center align-items-center">
+                            <h2 class="hero-captions text-light fw-bold text-center px-1">نحو أفضل الفرص العقارية، بخبرة لا تضاهى</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about my-5 py-4">
+            <div class="header position-relative text-center">
+                <h2 class="position-relative fw-bold mx-auto px-5">من نحن</h2>
+            </div>
+            <div class="container d-flex flex-column flex-md-row align-items-center mt-5 gap-3">
+                <img src="imgs/about.webp" class="img-fluid" alt="About Section Image"/>
+                <p>شركة أساس للوساطة العقارية هي شركة متخصصة في تقديم حلول عقارية متكاملة تجمع بين الخبرة العميقة وفهم احتياجات العملاء. نعمل على ربط الباحثين عن العقارات بالمشروعات السكنية والتجارية والاستثمارية المناسبة، مع ضمان أعلى مستويات الشفافية والمصداقية في كل خطوة.
+                نسعى في "أساس" إلى تقديم تجربة عقارية سلسة تبدأ من استشارتك الأولى، مرورًا باختيار العقار المناسب، وحتى إتمام إجراءات التعاقد. نعتمد على فريق محترف يمتلك معرفة واسعة بسوق العقارات، ويساعدك على اتخاذ القرار بثقة من خلال تقديم أفضل العروض والفرص المتاحة.
+                هدفنا هو بناء علاقة طويلة الأمد مع عملائنا تقوم على الوضوح، والثقة، والخبرة، لنكون دائمًا أساس اختيارك العقاري الأول.</p>
+            </div>
+            <div class="about-2 position-relative mt-5  d-flex justify-content-center align-items-center">
+                <div class="container position-relative z-3 text-light text-center">
+                    <h3 class="border-bottom mb-3">كلمة الرئيس التنفيذي</h3>
+                    <p>
+                        إن الاهتمام بتقديم خدمات عقارية متكاملة وموثوقة يعكس رؤيتنا في تمكين عملائنا من اتخاذ قراراتهم بثقة ووعي كامل بسوق العقارات المتطور. نحن نؤمن بأن الخبرة، الشفافية، والجودة في إدارة الصفقات العقارية هي الأساس لنجاح أي استثمار، ومن خلالها نتيح للعملاء فرصة اختيار العقار الأمثل، سواء للإقامة أو للاستثمار.
+                        إننا في شركة أساس نسعى دائمًا إلى تقديم تجربة عقارية سلسة ومتميزة، تُحافظ على مصالح عملائنا وتحقق أعلى العوائد لهم. ومن خلال فريقنا المتخصص، نعمل على توجيه العملاء، وتوفير الحلول الأنسب لكل احتياجاتهم، مع التركيز على تنمية فهمهم للسوق وتمكينهم من اتخاذ القرار الصحيح بثقة.
+                        لذلك، فإن رسالتنا تتمحور حول أن نكون الشريك الموثوق لكل من يبحث عن التميز في السوق العقاري، ونسعى باستمرار لتعزيز الثقة بيننا وبين عملائنا، وبناء علاقة طويلة الأمد تقوم على الاحترافية والشفافية.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="services my-5 py-4">
+            <div class="header position-relative text-center">
+                <h2 class="position-relative fw-bold mx-auto px-5">الخدمات</h2>
+            </div>
+            <div class="container mt-5 d-flex">
+                <button class="right-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#c4995b" class="bi bi-arrow-right-circle-fill" viewBox="0 0 16 16">
+                        <path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"/>
+                    </svg>
+                </button>
+                <div class="services-slider w-100 d-flex justify-content-start align-items-center flex-nowrap mt-3 mb-3 pt-2">
+                    <div class="service">
+                        <div class="text-center">
+                            <div class="card border-0 position-relative overflow-hidden cursor-pointer">
+                                <img src="imgs/service-1.webp" class="card-img" alt="Service Image 1">
+                                <div class="position-absolute top-50 end-50 w-100 text-center text-light z-3 p-2">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 11l2 2 4-4 4 4 2-2"/>
+                                        <path d="M2 7l4 4"/>
+                                        <path d="M22 7l-4 4"/>
+                                        <path d="M7 16l-3 3"/>
+                                        <path d="M17 16l3 3"/>
+                                    </svg>
+                                    <h5 class="card-title fs-6 fw-bold mt-1 mb-0">الوساطة في البيع والشراء</h5>
+                                </div>
+                            </div>
+                            <button class="btn position-relative text-light fw-bold px-4">أعرض المزيد</button>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="text-center">
+                            <div class="card border-0 position-relative overflow-hidden cursor-pointer">
+                            <img src="imgs/service-2.webp" class="card-img" alt="Service Image 2">
+                            <div class="position-absolute top-50 end-50 w-100 text-center text-light z-3 p-2">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 11l9-7 9 7v9a2 2 0 0 1-2 2h-4"/>
+                                    <path d="M9 22v-6h6v1"/>
+                                    <circle cx="17" cy="17" r="3"/>
+                                    <path d="M17 14v1"/>
+                                    <path d="M17 19v1"/>
+                                    <path d="M14 17h1"/>
+                                    <path d="M19 17h1"/>
+                                </svg>
+                                <h5 class="card-title fs-6 fw-bold mt-1 mb-0">إدارة الأملاك</h5>
+                            </div>
+                            </div>
+                            <button class="btn position-relative text-light fw-bold px-4">أعرض المزيد</button>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="text-center">
+                            <div class="card border-0 position-relative overflow-hidden cursor-pointer">
+                            <img src="imgs/service-3.webp" class="card-img" alt="Service Image 3">
+                            <div class="position-absolute top-50 end-50 w-100 text-center text-light z-3 p-2">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="7" r="4"/>
+                                    <path d="M6 21v-2a4 4 0 0 1 4-4h4"/>
+                                    <path d="M18 13h2v5l-2-1-2 1v-5h2z"/>
+                                </svg>
+                                <h5 class="card-title fs-6 fw-bold mt-1 mb-0">الاستشارات العقارية</h5>
+                            </div>
+                            </div>
+                            <button class="btn position-relative text-light fw-bold px-4">أعرض المزيد</button>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="text-center">
+                            <div class="card border-0 position-relative overflow-hidden cursor-pointer">
+                            <img src="imgs/service-4.webp" class="card-img" alt="Service Image 4">
+                            <div class="position-absolute top-50 end-50 w-100 text-center text-light z-3 p-2">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 11l9-7 4 3"/>
+                                    <path d="M13 4v13"/>
+                                    <path d="M3 11v4a2 2 0 0 0 2 2h6"/>
+                                    <path d="M16 14l4 2"/>
+                                    <path d="M16 10l4-2"/>
+                                </svg>
+                                <h5 class="card-title fs-6 fw-bold mt-1 mb-0">التسويق العقاري</h5>
+                            </div>
+                            </div>
+                            <button class="btn position-relative text-light fw-bold px-4">أعرض المزيد</button>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="text-center">
+                            <div class="card border-0 position-relative overflow-hidden cursor-pointer">
+                            <img src="imgs/service-5.webp" class="card-img" alt="Service Image 5">
+                            <div class="position-absolute top-50 end-50 w-100 text-center text-light z-3 p-2">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 12l-4 4-2-2"/>
+                                    <path d="M12 3a5 5 0 0 1 5 5c0 .7-.2 1.4-.4 2l-3.6 3.6L9 10.4C8.4 10.2 7.7 10 7 10a5 5 0 1 1 5-7z"/>
+                                </svg>
+                                <h5 class="card-title fs-6 fw-bold mt-1 mb-0">خدمات ما بعد البيع</h5>
+                            </div>
+                            </div>
+                            <button class="btn position-relative text-light fw-bold px-4">أعرض المزيد</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="left-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#c4995b" class="bi bi-arrow-left-circle-fill" viewBox="0 0 16 16">
+                        <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0m3.5 7.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="new-items py-5 text-center">
+            <div class="header position-relative text-center">
+                <h2 class="position-relative fw-bold mx-auto px-4 px-md-5">جديد العقارات المعروضة</h2>
+            </div>
+            <div class="container mt-5 d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+                <div class="position-relative overflow-hidden shadow-sm">
+                    <img src="imgs/new-1.webp" class="img-fluid col" alt="New Project 1"/>
+                </div>
+                <div class="position-relative overflow-hidden shadow-sm">
+                    <img src="imgs/new-2.webp" class="img-fluid col" alt="New Project 2"/>
+                </div>
+                <div class="position-relative overflow-hidden shadow-sm">
+                    <img src="imgs/new-3.webp" class="img-fluid col" alt="New Project 3"/>
+                </div>
+                <div class="position-relative overflow-hidden shadow-sm">
+                    <img src="imgs/new-4.webp" class="img-fluid col" alt="New Project 4"/>
+                </div>
+                <div class="position-relative overflow-hidden shadow-sm">
+                    <img src="imgs/new-5.webp" class="img-fluid col" alt="New Project 5"/>
+                </div>
+            </div>
+            <button class="btn text-light fw-bold mt-4">المزيد</button>
+        </section>
+
+        <section class="projects py-4 text-center">
+            <div class="header position-relative text-center">
+                <h2 class="position-relative fw-bold mx-auto px-5">مشاريعنا</h2>
+            </div>
+            <div class="container mt-5 d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+                <div class="card bg-transparent shadow overflow-hidden">
+                    <div class="overflow-hidden">
+                        <img src="imgs/proj-1.webp" class="card-img-top" alt="Project 1">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold mb-3">مدينة الأفق</h5>
+                        <a href="#" class="btn bg-transparent ms-auto d-block border-0 position-relative overflow-hidden py-0">
+                            <span class="position-relative z-3">أعرض المزيد</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="card bg-transparent shadow ">
+                    <div class="overflow-hidden">
+                        <img src="imgs/proj-2.webp" class="card-img-top" alt="Project 2">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold mb-3">الياسمين سيتي</h5>
+                        <a href="#" class="btn bg-transparent ms-auto d-block border-0 position-relative overflow-hidden py-0">
+                            <span class="position-relative z-3">أعرض المزيد</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="card bg-transparent shadow overflow-hidden">
+                    <div class="overflow-hidden">
+                        <img src="imgs/proj-3.webp" class="card-img-top" alt="Project 3">
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold mb-3">برايم تاور</h5>
+                        <a href="#" class="btn bg-transparent ms-auto d-block border-0 position-relative overflow-hidden py-0">
+                            <span class="position-relative z-3">أعرض المزيد</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <button class="btn text-light fw-bold mt-4">المزيد</button>
+        </section>
+
+        <section class="blog pt-4">
+            <div class="header position-relative text-center">
+                <h2 class="position-relative fw-bold mx-auto px-5">المدونة / الأخبار</h2>
+            </div>
+            <div class="content py-5">
+                <div class="container">
+                    <div class="card mb-3 shadow-sm">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="imgs/blog-1.webp" class="img-fluid rounded-start h-100" alt="Articles Img">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">مقالات عن السوق العقاري</h5>
+                                    <p class="card-text">معلومات وتحليلات مبسّطة تساعدك على فهم حركة السوق العقاري واتجاهاته الحالية.</p>
+                                    <p class="card-text"><small class="text-body-secondary">آخر تحديث منذ 5 أيام</small></p>
+                                    <a href="#" class="btn bg-transparent ms-auto d-block border-0 position-relative overflow-hidden py-0">
+                                        <span class="position-relative z-3">اضغط لمعرفة المزيد</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card mb-3 shadow-sm">
+                        <div class="row g-0">
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">نصائح استثمارية</h5>
+                                    <p class="card-text">إرشادات عملية تساعدك على اتخاذ قرارات استثمارية أذكى لتحقيق أعلى عائد ممكن.</p>
+                                    <p class="card-text"><small class="text-body-secondary">آخر تحديث منذ أسبوعين</small></p>
+                                    <a href="#" class="btn bg-transparent ms-auto d-block border-0 position-relative overflow-hidden py-0">
+                                        <span class="position-relative z-3">اضغط لمعرفة المزيد</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <img src="imgs/blog-2.webp" class="img-fluid rounded-end h-100" alt="Consultantions Img">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card shadow-sm">
+                        <div class="row g-0">
+                            <div class="col-md-4">
+                                <img src="imgs/blog-3.webp" class="img-fluid rounded-start h-100" alt="News Img">
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">آخر أخبار الشركة والمشاريع</h5>
+                                    <p class="card-text">تحديثات مستمرة عن أحدث مشاريعنا وإنجازات الشركة وكل جديد نقدّمه.</p>
+                                    <p class="card-text"><small class="text-body-secondary">آخر تحديث منذ 3 أيام</small></p>
+                                    <a href="#" class="btn bg-transparent ms-auto d-block border-0 position-relative overflow-hidden py-0">
+                                        <span class="position-relative z-3">اضغط لمعرفة المزيد</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="pt-4 position-relative">
+            <div class="container position-relative z-3 pb-4 mx-auto">
+                <div class="row">
+                    <div class="col-12 col-lg-4">
+                        <a href="/" class="d-flex align-items-center justify-content-start gap-1 mb-3">
+                            <img src="imgs/asas logo.svg" class="navbar-logo img-fluid" alt="Footer Logo"/>
+                            <div class="d-flex flex-column lh-sm dark-blue-color">
+                                <span class=""> أساس للوساطة العقارية</span>
+                                <span>ASAS Real Estate Brokerage</span>
+                            </div>
+                        </a>
+                        <p>
+                            شركة أساس للوساطة العقارية هي شركة متخصصة في تقديم حلول عقارية متكاملة تجمع بين الخبرة العميقة وفهم احتياجات العملاء... 
+                            <a href="#" class="dark-blue-color fw-bold">قراءة المزيد</a>
+                        </p>
+                    </div>
+                    <div class="col-12 col-lg-4 mb-4 mb-lg-0">
+                        <h4 class="fw-bold mb-3">روابط سريعة</h4>
+                        <div class="d-flex flex-column flex-md-row justify-content-start align-items-start gap-3">
+                            <ul>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">الرئيسية</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">من نحن</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">الخدمات</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">العقارات</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">المشاريع</a>
+                                </li>
+                            </ul>
+                            <ul>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">العروض الاستثمارية</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">المدونة/الأخبار</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">(FAQ) الأسئلة الشائعة</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">انضم لفريقنا</a>
+                                </li>
+                                <li>
+                                    <svg width="8" height="8" viewBox="0 0 8 8" fill="#c4995b" xmlns="http://www.w3.org/2000/svg" style="margin-right:8px;">
+                                        <circle cx="4" cy="4" r="4"/>
+                                    </svg>
+                                    <a href="#" class="footer-links text-body ms-2">تواصل معنا</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4">
+                        <h4 class="fw-bold mb-3">معلومات الاتصال</h4>
+                        <div class="mb-2">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#c4995b" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/>
+                            </svg>
+                            <a href="#" class="text-body">شارع التحرير، القاهرة، مصر</a>
+                        </div>
+                        <div class="mb-2">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#c4995b" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.21 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.21 1.11l-2.24 2.1z"/>
+                            </svg>
+                            <a href="tel:0123456789" class="text-body">0123-456-789</a>
+                        </div>
+                        <div class="mb-2">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="#c4995b" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                                <a href="mailto:info@asas.com" class="text-body">info@asas.com</a>
+                        </div>
+                        <div class="d-flex justify-content-start align-items-center gap-2">
+                            <a href="https://www.instagram.com" target="_blank" class="social-links px-2 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f2e6d5" class="bi bi-instagram" viewBox="0 0 16 16">
+                                    <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.x.com" target="_blank" class="social-links px-2 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f2e6d5" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.facebook.com" target="_blank" class="social-links px-2 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#f2e6d5" class="bi bi-facebook" viewBox="0 0 16 16">
+                                    <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright dark-blue-bg p-3 text-light d-flex flex-column flex-md-row justify-content-between align-items-center position-relative z-3">
+                <div class="d-flex align-items-center gap-1">
+                    <img src="imgs/smart-vision-logo.png" />
+                    <span>powered by</span>
+                </div>
+                <div>
+                    أساس للوساطة العقارية ©  <span id="copyright-year"></span> جميع الحقوق محفوظة. 
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>
